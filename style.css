@@ -94,3 +94,10 @@ footer {
   color: #666;
   font-size: 0.95rem;
 }
+
+.chinese-name {
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin: 0 0 12px;
+  color: #666;
+}
